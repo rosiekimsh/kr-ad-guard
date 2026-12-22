@@ -13,6 +13,7 @@ It reads the text inside banner images with **on-device OCR**, so it can catch b
 > The detection vocabulary is Korean (e.g. first-deposit bonus terms, Korean brand-style phrases), so it is designed for **Korean-language sites**.
 
 ## Install (1 minute, Chrome)
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/%EB%8F%84%EB%B0%85%EB%B0%B0%EB%84%88-%EC%B0%A8%EB%8B%A8%EA%B8%B0-kr-ad-guard/dmoaknhjhjfnempmjimbackljmeollae)** (recommended) — or load the release zip manually:
 1. Download `kr-ad-guard-v0.6.2.zip` from [**Releases**](../../releases/latest) and **unzip** it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped folder. Done!

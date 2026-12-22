@@ -11,6 +11,7 @@
 > 💡 놓치는 배너가 있거나 정상 이미지가 숨겨졌다면 팝업의 **이 페이지 복구**를 누르거나 **배너 직접 지우기**를 쓰세요.
 
 ## 설치 (1분, 크롬)
+**[Chrome 웹스토어에서 설치](https://chromewebstore.google.com/detail/%EB%8F%84%EB%B0%85%EB%B0%B0%EB%84%88-%EC%B0%A8%EB%8B%A8%EA%B8%B0-kr-ad-guard/dmoaknhjhjfnempmjimbackljmeollae)** (권장) — 또는 릴리스 zip을 직접 로드:
 1. [**Releases**](../../releases/latest)에서 `kr-ad-guard-v0.6.2.zip`을 받아 **압축 풀기**
 2. 크롬 주소창에 `chrome://extensions` 입력 → 오른쪽 위 **개발자 모드** 켜기
 3. **압축해제된 확장 프로그램을 로드합니다** → 압축 푼 폴더 선택. 끝!
